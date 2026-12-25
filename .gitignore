@@ -1,0 +1,5 @@
+env/
+.env
+uploaded_document.pdf
+__pycache__/
+*.pyc
