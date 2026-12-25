@@ -62,8 +62,8 @@ User asks a question ──► Similarity Search (top k=2 chunks)
 
 ## Run Locally
 ```bash
-git clone [https://github.com/](https://github.com/)<your-username>/<your-repo-name>.git
-cd <your-repo-name>
+git clone (https://github.com/khushisoumya2005/Pdf-QnA-Chatbot.git
+cd Pdf-QnA-Chatbot
 
 # Create and activate virtual environment (Windows)
 python -m venv env
