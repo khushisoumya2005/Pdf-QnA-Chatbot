@@ -45,7 +45,7 @@ User asks a question ──► Similarity Search (top k=2 chunks)
 
 
 ## Live Demo
-- **App URL:** *(Add your Streamlit Cloud URL here after deploying)*
+- **App URL:** *(https://pdf-qna-chatbot1623.streamlit.app/)*
 
 ### 1. Upload Screen
 ![Upload Screen](<Screenshot 2026-12-25 215126.png>)
